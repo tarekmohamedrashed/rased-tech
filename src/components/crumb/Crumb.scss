@@ -1,0 +1,30 @@
+
+.bread-crumbs {
+
+    margin-block: 3rem;
+
+    a, span {
+        color: var(--black-color);
+        opacity: 0.5;
+        font-weight: 500;
+        font-size: 1.1rem;
+
+        &.back {
+            color: var(--main-color);
+            opacity: 1;
+        }
+    }
+
+    svg {
+        font-size: 1.25rem;
+        margin-inline: 0.25rem;
+        color: var(--main-color);
+        transition: all 0.3s;
+    }
+    
+    &:hover {
+        svg {
+            color: var(--second-color);
+        }
+    }
+}

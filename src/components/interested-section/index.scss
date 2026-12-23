@@ -1,0 +1,44 @@
+.interested-section {
+    background-color: var(--input);
+    padding-block: 4rem;
+    color: var(--black-color);
+
+    .interested-content {
+        h3 {
+            font-weight: bold;
+        }
+    }
+
+    .section-content {
+        text-align: end;
+
+        @media (width < 768px) {
+            text-align: start;
+        }
+        a {
+            border: 2px solid var(--main-color) !important;
+            border-radius: 1.75rem !important;
+            color: var(--main-color) !important;
+            padding: 1rem 2.5rem !important;
+            background-color: var(--transparent) !important;
+            font-weight: bold !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 0.5rem !important;
+
+            svg {
+                color: var(--main-color) !important;
+            }
+
+            &:hover {
+                background-color: var(--second-color) !important;
+                color: var(--white-color) !important;
+                border: 2px solid var(--transparent) !important;
+
+                svg {
+                    color: var(--white-color) !important;
+                }
+            }
+        }
+    }
+}

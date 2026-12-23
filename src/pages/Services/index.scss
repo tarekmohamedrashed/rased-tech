@@ -1,0 +1,219 @@
+.services-page {
+
+    .section-content {
+        &.item {
+            p {
+
+                span {
+                    margin-bottom: 1rem;
+                }
+                ul {
+                    li {
+                        margin-block: 1.5rem;
+                        &:last-child {
+                            margin-bottom: 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .service-slide {
+        background-color: #fefefe;
+        margin-inline: auto;
+        margin-bottom: 0.25rem;
+        border-radius: 0.5rem;
+        height: auto;
+        overflow: hidden;
+        box-shadow: var(--secondBoxShadow);
+        transition: all 0.3s;
+
+        &:hover {
+            box-shadow: var(--thirdBoxShadow);
+        }
+    
+        @media (width < 768px) {
+            width: 100% !important;
+        }
+    
+        img {
+            width: 100% !important;
+            height: 280px;
+            margin-bottom: 1.5rem !important;
+            transition: all 0.5s;
+    
+            &:hover {
+                transform: scale(1.15, 1.15);
+            }
+        }
+    
+        .content-service {
+            color: var(--main-color);
+            display: inline-block;
+            padding-inline: 1.5rem 0.75rem;
+            padding-block-end: 1.5rem;
+
+            a {
+                color: var(--main-color);
+            }
+
+            p {
+                color: var(--black-color) !important;
+                opacity: 0.5;
+                line-height: 1.25;
+                font-size: 18px;
+                margin-bottom: 0;
+                min-height: 70px;
+            }
+
+            .section-content {
+                margin-top: 1rem;
+
+                a {
+                    color: var(--second-color);
+
+                    svg {
+                        color: var(--second-color);
+                    }
+
+                    &:hover {
+                        color: var(--main-color) !important;
+
+                        svg {
+                            color: var(--main-color) !important;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .fixed-section {
+        background-image: url('../../assets/home/charge.jpg');
+        height: 60vh;
+        background-position: center;
+        background-size: cover;
+        background-attachment: fixed;
+
+        &.item {
+            height: 90vh;
+            animation: 20s infinite ease-in-out;
+
+            &.smart-home {
+                background-image: url('../../assets/home/cams/pexels-photo-13466254.jpeg');
+                animation-name: smart;
+            }
+
+            &.networking {
+                background-image: url('../../assets/home/networking/network3.jpeg');
+                animation-name: network;
+            }
+
+            &.vacuum {
+                background-image: url('../../assets/home/central-vacuum/vacuum.jpeg');
+                animation-name: vacuum;
+            }
+
+            &.charge {
+                background-image: url('../../assets/home/charge/charge4.jpg');
+                animation-name: charge;
+            }
+
+            .special-w {
+                width: 92%;
+            }
+
+            .cont-info {
+                background-color: rgba(134,134,134,0.7);
+                border: 1px solid var(--white-color);
+                padding-block: 1.5rem;
+                padding-inline: 2rem 1rem;
+                max-width: 600px;
+
+                h6 {
+                    color: var(--main-color);
+                    margin-bottom: 1.5rem;
+                    font-weight: 600;
+                    font-size: 15px;
+                }
+
+                ul {
+                    padding-inline-start: 18px;
+                    margin-bottom: 0;
+                    color: var(--white-color);
+                    font-size: 15px;
+
+                    li {
+                        margin-bottom: 1rem;
+                        line-height: 1.5;
+                        &::marker {
+                            color: var(--second-color);
+                        }
+                        &:last-child {
+                            margin-bottom: 0;
+                        }
+                    }
+                }
+            }
+
+            .section-content {
+                margin-top: 4rem;
+
+                a {
+                    background-color: var(--second-color);
+                    border: 2px solid var(--second-color);
+                    color: var(--white-color);
+
+                    svg {
+                        color: var(--white-color);
+                    }
+
+                    &:hover {
+                        background-color: var(--transparent);
+                        color: var(--white-color) !important;
+
+                        svg {
+                            color: var(--white-color);
+                        }
+                    }
+                }
+            }
+        }
+
+        @keyframes smart {
+            0% {
+                background-image: url('../../assets/home/cams/pexels-photo-13466254.jpeg');
+            }
+            50% {
+                background-image: url('../../assets/home/cams/pexels-photo-13072973.jpeg');
+            }
+        }
+
+        @keyframes network {
+            0% {
+                background-image: url('../../assets/home/networking/network3.jpeg');
+            }
+            50% {
+                background-image: url('../../assets/home/networking/network1.jpg');
+            }
+        }
+
+        @keyframes vacuum {
+            0% {
+                background-image: url('../../assets/home/central-vacuum/vacuum.jpeg');
+            }
+            50% {
+                background-image: url('../../assets/home/vacuum.jpeg');
+            }
+        }
+
+        @keyframes charge {
+            0% {
+                background-image: url('../../assets/home/charge/charge4.jpg');
+            }
+            50% {
+                background-image: url('../../assets/home/charge.jpg');
+            }
+        }
+    }
+}

@@ -1,0 +1,53 @@
+.career-page {
+
+    .section-content {
+        p {
+            ul {
+                li {
+                    margin-bottom: 1rem;
+                }
+            }
+        }
+
+        .cont-table{
+            overflow-x: auto;
+            table {
+                max-width: 900px;
+                font-weight: 600;
+                thead {
+                    tr {
+                        th {
+                            color: var(--white-color);
+                            background-color: var(--main-color);
+                            padding: 1.25rem;
+                            transition: all 0.25s;
+                            vertical-align: middle;
+                            white-space: nowrap;
+    
+                            &:hover {
+                                background-color: var(--second-color);
+                            }
+                        }
+                    }
+                }
+                tbody {
+                    tr {
+                        td {
+                            color: var(--black-color);
+                            opacity: 0.5;
+                            padding: 1.25rem;
+                            transition: all 0.25s;
+                            vertical-align: middle;
+                            white-space: nowrap;
+
+                            &:hover {
+                                color: var(--second-color);
+                                opacity: 0.75;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
