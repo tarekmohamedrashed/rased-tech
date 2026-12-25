@@ -4,6 +4,10 @@ Bilingual (Arabic/English) corporate website for Rased Tech, a Saudi technology 
 
 Client: [Rased Tech on LinkedIn](https://www.linkedin.com/company/rased-tech/home/)
 
+**Live demo:** [rased-tech-coral.vercel.app](https://rased-tech-coral.vercel.app)
+
+> This is a portfolio demo copy and is hidden from search engines.
+
 ## Screenshots
 
 | Arabic (RTL) | English |
